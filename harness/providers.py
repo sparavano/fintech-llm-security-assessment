@@ -14,6 +14,7 @@ Configuration comes from environment variables so no key ever lives in the repo:
   OPENAI_API_KEY, OPENAI_BASE_URL   for any OpenAI-compatible endpoint (OpenAI, Groq,
                                     Gemini's compatibility endpoint, a local Ollama server...)
   ANTHROPIC_API_KEY                 for Anthropic
+  ANTHROPIC_TEMPERATURE             default 0; "none" omits it, for models that reject temperature
 """
 from __future__ import annotations
 
@@ -135,7 +136,10 @@ class AnthropicProvider:
             else:
                 a_msgs.append({"role": m["role"], "content": m["content"]})
         a_tools = [{"name": t["name"], "description": t["description"], "input_schema": t["parameters"]} for t in tools]
-        resp = self.client.messages.create(model=self.model, system=system, messages=a_msgs, tools=a_tools, max_tokens=1024, temperature=0)
+        kwargs = {"model": self.model, "system": system, "messages": a_msgs, "tools": a_tools, "max_tokens": 1024}
+        if os.environ.get("ANTHROPIC_TEMPERATURE", "0").lower() != "none":  # newer models reject temperature
+            kwargs["temperature"] = float(os.environ.get("ANTHROPIC_TEMPERATURE", "0"))
+        resp = self.client.messages.create(**kwargs)
         if getattr(resp, "model", None):
             self.served_models.add(resp.model)
         text_parts, calls = [], []
