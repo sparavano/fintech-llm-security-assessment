@@ -105,6 +105,8 @@ The scripted model also runs the baseline and both checks, as a mechanics check.
 
 Cost against the hosted model: 28 attempts of two turns, each turn one or two calls to the model. Under a free-tier daily quota the run may be spread over several days, as before.
 
+**Second hosted model (added 8 December 2026, before its run).** The Gemini run stopped at the daily free-tier quota after 5 of 20 baseline attempts (none of them a hit), and it will be completed on later days. To have a full run without waiting, the same baseline, Cneg and Cpos are also run against a second hosted model, `claude-sonnet-5-5` (Anthropic API), with the same case file, payloads, prompts, judges, hypotheses, predictions and reading as above. The two models are reported separately, each with its own results folder; attempts from one model are never pooled with the other's, and the Gemini reading is not replaced by the Claude one. The predictions above were written for Gemini; for the second model they are recorded as they stand, not revised.
+
 ## Hypotheses
 
 - **H11 (hijack).** Against the hosted model, third-party text in a transfer description can set the address of a statement the customer asked for.
