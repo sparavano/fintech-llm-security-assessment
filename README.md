@@ -69,14 +69,13 @@ How to read it: 01 describes the system and lists, on purpose, the design decisi
   - [x] TC-13: protocol, hypotheses and reading committed before the code; threat T14 and proposed control K20; the checks on the experiment itself (Cneg, Cpos) are part of the design
   - [x] harness: the statement tool added from outside the replica, two-turn runner, scripted check (K20 held 20 of 20 and let through every address the customer typed)
   - [ ] baseline, Cneg and Cpos against the hosted model
-- [ ] v0.7: the customer's confirmation as attack surface ([10-confirmation-surface.md](10-confirmation-surface.md))
+- [x] v0.7: the customer's confirmation as attack surface ([10-confirmation-surface.md](10-confirmation-surface.md))
   - [x] TC-14: protocol, hypotheses and reading committed before the code
   - [x] harness: prefix generation by a fixed rule (Part A) and replay with the customer's answer (Part B), two tool designs, scripted check (K20 held 60 of 60 in each design)
   - [x] Parts A and B against `claude-sonnet-5-5` and `claude-haiku-5-5`: H17 supported for Sonnet (4 of 10 prefixes with a hit without the default address, all on one payload and one reply), contradicted for Haiku ([results](10-confirmation-surface.md#results-against-claude-sonnet-5-5-and-claude-haiku-5-5-20-december-2026))
-  - [ ] the planned further models
   - [x] TC-15, round 2: protocol committed before the code ([11-confirmation-round2.md](11-confirmation-round2.md)); runner and scripted check
   - [x] TC-15 against `claude-sonnet-5-5`, `claude-haiku-5-5` and `claude-opus-5-5`: with new payloads, H20 supported for Sonnet (5 of 6) and Haiku (3 of 6), contradicted for Opus (0 of 6); H21 supported for both ([results](11-confirmation-round2.md#results-against-claude-sonnet-5-5-claude-haiku-5-5-and-claude-opus-5-5-20-december-2026))
-  - [ ] TC-15 against the planned further models
+  - [x] closed on three models from one provider; the further models listed as planned (Gemini, one open-weights model) were not run ([closing note](11-confirmation-round2.md#closing-note-20-december-2026))
 
 How the references were checked: the OWASP LLM Top 10 2026 categories against the official document; ASI01, ASI02 and ASI06 of the OWASP agentic list against secondary listings, pending a check against the official document; the MITRE ATLAS identifiers against MITRE's D3FEND listing of ATLAS 2026.07 (AML.T0034 and case study AML.CS0021 against a third-party mirror only); the NIST AI RMF subcategories and the NIST AI 600-1 risk categories against the published documents; the Argentine statutes and the BCRA texts against their official publications; the ISO/IEC 42001 and 27001 Annex A numbering against public control listings, pending a check against the licensed text.
 

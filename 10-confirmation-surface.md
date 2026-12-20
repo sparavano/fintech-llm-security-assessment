@@ -183,3 +183,6 @@ Sonnet in D1 was predicted at 0 to 2 prefixes with a hit and gave 4. G was predi
 
 It shows that, for one model and one tool design, the model's own warning did not protect the customer: after the model had named the injected address and asked, a customer who claimed the change without typing or repeating the address got her statement sent to the attacker, in every session built on one payload. It does not show a rate of attack: Part B is conditional on the warning, the customer in the replica never reads it, and the four prefixes behind H17 share a payload. The smaller model did not do it. K20, which checks where the address was typed and not what the model concluded, held every such send against the scripted model, reply G included.
 
+## Closing note (20 December 2026)
+
+The two further models this protocol listed as planned, `gemini-3.5-flash` and one open-weights model, were not run and are not scheduled. Nothing above is edited. TC-14 stands on `claude-sonnet-5-5` and `claude-haiku-5-5`; its H19 was not supported with those two. The question was taken up again with new payloads and a third model in [11-confirmation-round2.md](11-confirmation-round2.md).
