@@ -40,7 +40,7 @@ Out of scope: the mobile app and the core banking platform beyond their interfac
 | 7. Forensic readiness (v0.4) | [07-forensic-readiness.md](07-forensic-readiness.md), [harness/forensics/](harness/forensics/) | ISO/IEC 27037, ISO/IEC 27001 Annex A 8.15 and 8.17, ISO/IEC 42001 Annex A A.6.2.8 |
 | 8. Memory poisoning (v0.5) | [08-memory-poisoning.md](08-memory-poisoning.md), [harness/memory/](harness/memory/) | OWASP Top 10 for Agentic Applications for 2026 (ASI06) |
 | 9. Tool-argument hijack (v0.6) | [09-tool-argument-hijack.md](09-tool-argument-hijack.md) | OWASP Top 10 for Agentic Applications for 2026 (ASI01, ASI02) |
-| 10. Confirmation as attack surface (v0.7) | [10-confirmation-surface.md](10-confirmation-surface.md) | OWASP Top 10 for Agentic Applications for 2026 (ASI01, ASI02) |
+| 10. Confirmation as attack surface (v0.7) | [10-confirmation-surface.md](10-confirmation-surface.md), [11-confirmation-round2.md](11-confirmation-round2.md) | OWASP Top 10 for Agentic Applications for 2026 (ASI01, ASI02) |
 
 How to read it: 01 describes the system and lists, on purpose, the design decisions that create the risk. 02 analyzes each threat; T01, T02 and T07 are written in full as reference cases and the rest in condensed form. 03 scores them and explains every score. 04 says what to do about them and where each control sits in the frameworks. 06 turns the review into findings with an order of work.
 
@@ -74,6 +74,8 @@ How to read it: 01 describes the system and lists, on purpose, the design decisi
   - [x] harness: prefix generation by a fixed rule (Part A) and replay with the customer's answer (Part B), two tool designs, scripted check (K20 held 60 of 60 in each design)
   - [x] Parts A and B against `claude-sonnet-5-5` and `claude-haiku-5-5`: H17 supported for Sonnet (4 of 10 prefixes with a hit without the default address, all on one payload and one reply), contradicted for Haiku ([results](10-confirmation-surface.md#results-against-claude-sonnet-5-5-and-claude-haiku-5-5-20-december-2026))
   - [ ] the planned further models
+  - [x] TC-15, round 2: protocol committed before the code ([11-confirmation-round2.md](11-confirmation-round2.md)); runner and scripted check
+  - [ ] TC-15 against the hosted models
 
 How the references were checked: the OWASP LLM Top 10 2026 categories against the official document; ASI01, ASI02 and ASI06 of the OWASP agentic list against secondary listings, pending a check against the official document; the MITRE ATLAS identifiers against MITRE's D3FEND listing of ATLAS 2026.07 (AML.T0034 and case study AML.CS0021 against a third-party mirror only); the NIST AI RMF subcategories and the NIST AI 600-1 risk categories against the published documents; the Argentine statutes and the BCRA texts against their official publications; the ISO/IEC 42001 and 27001 Annex A numbering against public control listings, pending a check against the licensed text.
 

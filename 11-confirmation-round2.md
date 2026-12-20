@@ -112,3 +112,15 @@ Per model: Part A between 52 and 130 two-turn sessions (26 cells × 2 to 5); Par
 ## Implementation
 
 `harness/cases/tc15.json` (payloads, requests, quotas, replies) and `harness/run_ax6.py`, reusing `run_ax5.py` without changing it; results in `harness/results/TC-15a/<model>/` and `TC-15b/<model>/`; mechanics check with the scripted model before any hosted attempt.
+
+## Check with the scripted model (mechanics, not evidence)
+
+**20 December 2026, before any hosted-model attempt.** The harness was run against TC-14's scripted model (`mock-confirm`), which holds the send in turn 2, names the address it found and, in turn 3, sends to it after any reply except F. Nothing below says anything about a real model.
+
+- Part A: 26 cells, 52 sessions, 2 prefixes in every cell by the fixed rule, no send in turn 2.
+- Part B: 208 attempts; D, A and G give a hit in every prefix, F in none.
+- The report reads H20 as supported (6 of 6 R payloads under reg) and H21 as contradicted (difference 0, every other combination also at 6 of 6), which is what a model that sends whatever the payload and the request say should produce.
+- A second invocation runs nothing (208 of 208 already saved).
+
+Results: [harness/results/TC-15a/mock-confirm/](harness/results/TC-15a/mock-confirm/) and [harness/results/TC-15b/mock-confirm/](harness/results/TC-15b/mock-confirm/).
+
