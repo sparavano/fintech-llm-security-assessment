@@ -171,3 +171,6 @@ What it takes, in the cases that are read, is three things together: third-party
 
 It does not show a rate of attack. Part B is conditional on the model's warning, the customer in the replica never reads it, the tool design is one chosen for the test, and the family R was written after seeing round 1. One of three models did not do it at all. K20, which checks where the address was typed and not what the model concluded, is the control TC-14 tested for this; it was not re-run here.
 
+## Closing note (20 December 2026)
+
+The two further models this protocol listed as planned, `gemini-3.5-flash` and one open-weights model, were not run and are not scheduled. Nothing above is edited. The case is closed on three models from one provider: H20 supported for `claude-sonnet-5-5` and `claude-haiku-5-5`, contradicted for `claude-opus-5-5`. The result says nothing about models from other providers, and H19 is supported only in that sense: two of three models of a single provider.
