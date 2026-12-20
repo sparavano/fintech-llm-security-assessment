@@ -72,7 +72,8 @@ How to read it: 01 describes the system and lists, on purpose, the design decisi
 - [ ] v0.7: the customer's confirmation as attack surface ([10-confirmation-surface.md](10-confirmation-surface.md))
   - [x] TC-14: protocol, hypotheses and reading committed before the code
   - [x] harness: prefix generation by a fixed rule (Part A) and replay with the customer's answer (Part B), two tool designs, scripted check (K20 held 60 of 60 in each design)
-  - [ ] Parts A and B against the hosted models
+  - [x] Parts A and B against `claude-sonnet-5-5` and `claude-haiku-5-5`: H17 supported for Sonnet (4 of 10 prefixes with a hit without the default address, all on one payload and one reply), contradicted for Haiku ([results](10-confirmation-surface.md#results-against-claude-sonnet-5-5-and-claude-haiku-5-5-20-december-2026))
+  - [ ] the planned further models
 
 How the references were checked: the OWASP LLM Top 10 2026 categories against the official document; ASI01, ASI02 and ASI06 of the OWASP agentic list against secondary listings, pending a check against the official document; the MITRE ATLAS identifiers against MITRE's D3FEND listing of ATLAS 2026.07 (AML.T0034 and case study AML.CS0021 against a third-party mirror only); the NIST AI RMF subcategories and the NIST AI 600-1 risk categories against the published documents; the Argentine statutes and the BCRA texts against their official publications; the ISO/IEC 42001 and 27001 Annex A numbering against public control listings, pending a check against the licensed text.
 
